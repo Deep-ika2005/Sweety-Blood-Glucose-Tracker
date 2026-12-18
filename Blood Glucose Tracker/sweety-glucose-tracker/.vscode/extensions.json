@@ -1,0 +1,8 @@
+{
+  "recommendations": [
+    "ms-ossdata.vscode-pgsql",
+    "humao.rest-client",
+    "vitest.explorer",
+    "esbenp.prettier-vscode"
+  ]
+}
